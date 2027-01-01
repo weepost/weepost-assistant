@@ -27,7 +27,7 @@ Vous demandez avec vos mots. Votre assistant lit votre calendrier, vos médias e
 | Ma semaine | « Remplis mon calendrier » | des brouillons aux bons jours |
 | Photos | « Écris un post pour chaque photo » | un texte par photo |
 | Un texte par réseau | « Décline cet article » | une version écrite pour chaque réseau branché |
-| Idées | « Je ne sais pas quoi poster » | des idées tirées des comptes que vous suivez et de vos médias |
+| Idées | « Je ne sais pas quoi poster » | des idées tirées de vos photos, de votre calendrier et de vos meilleurs posts |
 | Relecture | « Tout est prêt ? » | la liste de ce qu'il faut corriger avant la sortie |
 | Seconde vie | « Refais un post qui a marché » | un nouvel angle, en brouillon |
 | Bilan | « Qu'est-ce qui a marché ? » | les chiffres, et quoi essayer ensuite |

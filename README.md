@@ -27,7 +27,7 @@ You ask in plain words. Your assistant reads your calendar, your media library a
 | Plan my week | "Fill my calendar" | drafts on the right days |
 | Photos to drafts | "Write a post for each photo" | one text per photo |
 | Adapt for each network | "Turn this article into posts" | a version written for each connected network |
-| Find post ideas | "I don't know what to post" | ideas from the accounts you follow and your own library |
+| Find post ideas | "I don't know what to post" | ideas from your own photos, calendar and best posts |
 | Check my calendar | "Is everything ready?" | a list of what to fix before it goes out |
 | Reuse best posts | "Redo a post that worked" | a new angle, as a draft |
 | Review results | "What worked?" | the figures, and what to try next |
