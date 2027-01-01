@@ -1,0 +1,10 @@
+{
+  "name": "weepost",
+  "version": "1.0.0",
+  "description": "Prepare, schedule and review your social posts in WeePost, from your assistant.",
+  "author": { "name": "WeePost", "email": "contact@weepost.fr", "url": "https://weepost.fr" },
+  "license": "MIT",
+  "homepage": "https://weepost.fr",
+  "privacyPolicyUrl": "https://weepost.fr/privacy",
+  "keywords": ["social media", "calendar", "drafts", "scheduling", "approval"]
+}

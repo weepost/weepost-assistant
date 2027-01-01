@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.weepost/weepost",
+  "title": "WeePost",
+  "description": "Prepare, schedule and review social posts in WeePost, with the rights you choose.",
+  "version": "1.0.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://api.weepost.fr/api/v1/mcp" } ]
+}

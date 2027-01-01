@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "weepost",
+  "version": "1.0.0",
+  "description": "Prepare, schedule and review your social posts in WeePost, from your assistant.",
+  "author": { "name": "WeePost" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "WeePost",
+        "shortDescription": "Prepare, schedule and review your social posts.",
+        "longDescription": "Work in your existing WeePost account: read your calendar, media library and results, create drafts, ask for approval and, only if you allow it, schedule or publish. You choose each right when you connect and can remove access at any time.",
+        "developerName": "WeePost",
+        "category": "Productivity",
+        "websiteURL": "https://weepost.fr",
+        "supportURL": "https://weepost.fr/contact",
+        "privacyPolicyURL": "https://weepost.fr/privacy",
+        "termsOfServiceURL": "https://weepost.fr/terms",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

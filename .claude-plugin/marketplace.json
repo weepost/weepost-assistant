@@ -1,0 +1,8 @@
+{
+  "name": "weepost",
+  "description": "Official WeePost plugins for assistants.",
+  "owner": { "name": "WeePost", "email": "contact@weepost.fr" },
+  "plugins": [
+    { "name": "weepost", "source": "./", "description": "Prepare, schedule and review your social posts in WeePost, from your assistant." }
+  ]
+}
